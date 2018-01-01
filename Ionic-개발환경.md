@@ -49,4 +49,5 @@ URL :  [https://nodejs.org/ko/](https://nodejs.org/ko/)
 * Android Studio Web Site
 URL : [https://developer.android.com/studio/index.html](https://developer.android.com/studio/index.html)
 * JAVA WEb Site
-URL : [https://java.com/ko/](https://java.com/ko/)
+URL : [https:/java.com/ko/](https://java.com/ko/)
+* ActiveState Code : [http://code.activestate.com/recipes/](http://code.activestate.com/recipes/)
