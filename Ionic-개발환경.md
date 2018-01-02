@@ -2,7 +2,7 @@
 ## Node.js
 ionic / cordova framework는 node.js를 기반으로 운영이 됩니다.
 node 공식 사이트에서 node 설치 프로그램을 다운로드 받은 후 설치합니다.
-* node 공식 사이트 : https://nodejs.org/ko/(https://nodejs.org/ko/)
+* node 공식 사이트 : [https://nodejs.org/ko/](https://nodejs.org/ko/)
 
 ## ionic / cordova
 node 설치가 완료되면 ionic 과 cordova를 설치합니다.
