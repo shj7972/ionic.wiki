@@ -44,6 +44,8 @@ URL : [https://ionicframework.com/docs/](https://ionicframework.com/docs/)
 URL : [https://console.firebase.google.com/](https://console.firebase.google.com/)
 * VS Code Web SIte
 URL :  [https://code.visualstudio.com/](https://code.visualstudio.com/)
+* VS Code Git 연동
+URL : [http://shlee0882.tistory.com/48](http://shlee0882.tistory.com/48)
 * NodeJS Web Site
 URL :  [https://nodejs.org/ko/](https://nodejs.org/ko/)
 * Android Studio Web Site
